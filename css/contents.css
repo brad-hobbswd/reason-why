@@ -3,3 +3,9 @@
 .chapters h2 a:link,.chapters h2 a:visited,.closing a:link,.closing a:visited{color:var(--wine);text-decoration:none}
 .chapters h2 a:hover,.chapters h2 a:focus-visible,.closing a:hover,.closing a:focus-visible{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 .chapters h2 a:active,.closing a:active{color:var(--wine)}
+
+
+/* Site-wide content links use the book's burgundy and gold palette. */
+.page a:link,.page a:visited,.intro a:link,.intro a:visited{color:var(--wine)}
+.page a:hover,.page a:focus-visible,.intro a:hover,.intro a:focus-visible{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:4px}
+.page a:active,.intro a:active{color:var(--wine)}
